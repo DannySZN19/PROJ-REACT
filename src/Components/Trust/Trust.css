@@ -1,0 +1,47 @@
+.Trust {
+    padding-top: 150px;
+}
+
+.Trust-Cont {
+    background-image:
+        url(../../assets/bg.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 70vh;
+    padding: 0 5rem;
+}
+
+.Trust-Sec img {
+    width: 65%;
+    padding-top: 100px;
+
+}
+
+.Trust-Sec {
+    display: flex;
+    justify-content: center;
+}
+
+
+.Ness img {
+    padding-top: 130px;
+    width: 30%;
+}
+
+.Gets img {
+    padding-top: 25px;
+    width: 30%;
+
+}
+
+.text4 h1 {
+    font-size: 40px;
+    font-weight: 600;
+    color: white;
+}
+
+.text4 p {
+    color: white;
+    font-size: 15px;
+}

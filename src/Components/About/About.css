@@ -1,0 +1,11 @@
+
+.scoop{
+    display: flex;
+    gap: 150px;
+    padding-top: 100px;
+    margin-left: 150px;
+}
+.text2 h1{
+    font-weight: 600;
+    font-size: 35px;
+}

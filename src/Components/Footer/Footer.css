@@ -1,0 +1,53 @@
+.Footer{
+    padding-top: 130px; 
+}
+
+.upgrade{
+    justify-content: center;
+    display: flex;
+}
+.text8{
+    text-align: center;
+    width: 40%;
+    justify-content: space-between;
+    display: flex;
+    margin: 0 auto;
+}
+
+.text8 p{
+    margin-right: 25px;
+}
+
+.cons{
+    justify-content: center;
+    display: flex;
+    gap: 12px;
+}
+
+.back p{
+    text-align: center;
+}
+
+.back p span{
+    font-style: italic;
+    font-weight: bolder;
+}
+
+.policy{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    width: 40%;
+    margin: 0 auto;
+
+}
+
+
+
+.monks{
+    justify-content: center;
+    display: flex;
+
+}

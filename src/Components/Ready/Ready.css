@@ -1,0 +1,44 @@
+.Ready{
+    padding-top: 100px;
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+
+}
+
+.Ready-cont{
+    background-image:
+    url(../../assets/bg.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 65vh;
+    padding: 0 5rem;  
+}
+
+.Ready-sec{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding-top: 70px;
+    gap: 90px;
+}
+
+.Sets img{
+    height: auto;
+    max-width: 100%;
+}
+
+.text7 h1 {
+    font-size: 40px;
+    font-weight: 600;
+    color: white;
+}
+
+.text7 p {
+    color: white;
+    font-size: 15px;
+}
+

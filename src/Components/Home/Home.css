@@ -1,0 +1,36 @@
+.Home-Cont{
+    background-image:
+    url(../../assets/bgMask.png),
+    url(../../assets/bgPat.png),
+    url(../../assets/bg.png);
+    background-position:  center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    padding: 0 5rem;
+    
+}
+.plat{
+    padding-top: 130px;
+    width: 60%;
+}
+.Open img{
+    padding-top: 25px;
+    width: 30%;
+}
+.text-container h1{
+    font-size: 70px;
+    font-weight: 600;
+    color: white;
+}
+.text-container span{
+    color: yellow;
+}
+.text-container p{
+    color: white;
+    font-size: 15px;
+}
+.Home-Sec{
+    display: flex;
+    justify-content: space-between;
+}
